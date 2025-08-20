@@ -18,6 +18,9 @@
     - Reduced eye strain with carefully selected colors
     ]]></description>
 
+    <!-- IntelliJ Platform Compatibility -->
+    <idea-version since-build="252" until-build="253.*"/>
+
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
