@@ -1,15 +1,26 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.konnta0.intellijnoctistheme</id>
-    <name>intellij-noctis-theme</name>
+    <name>Noctis Theme</name>
     <vendor>konnta0</vendor>
+    <version>1.0.0</version>
+    
+    <description><![CDATA[
+    Noctis theme collection for IntelliJ IDEA, ported from the popular VS Code theme by Liviu Schera.
+    
+    This plugin provides the beautiful Noctis Viola dark theme with carefully crafted syntax highlighting
+    and UI colors optimized for long coding sessions.
+    
+    Features:
+    - Dark theme with violet/purple accent colors
+    - Syntax highlighting optimized for multiple programming languages
+    - Consistent color scheme across the entire IDE
+    - Reduced eye strain with carefully selected colors
+    ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
-
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.konnta0.intellijnoctistheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.konnta0.intellijnoctistheme.startup.MyProjectActivity" />
+        <themeProvider id="noctis-viola-theme" path="/noctis-viola.theme.json"/>
     </extensions>
 </idea-plugin>
