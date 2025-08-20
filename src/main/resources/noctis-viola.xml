@@ -1,14 +1,77 @@
 <scheme name="Viola" version="1" parent_scheme="Darcula">
   <colors>
+    <!-- Editor background and foreground -->
     <option name="GUTTER_BACKGROUND" value="30243D" />
-    <option name="INDENT_GUIDE" value="4A4056" />
-    <option name="SELECTED_INDENT_GUIDE" value="4A4056" />
-    <option name="WHITESPACES" value="4A4056" />
-    <option name="SELECTION_BACKGROUND" value="4C3A60" />
+    <option name="EDITOR_BACKGROUND" value="30243D" />
+    <option name="EDITOR_FOREGROUND" value="CCBFD9" />
+    
+    <!-- Line numbers -->
+    <option name="LINE_NUMBERS_COLOR" value="B3A5C0" />
+    <option name="SELECTED_LINE_NUMBER_COLOR" value="996BC7" />
+    
+    <!-- Caret and selection -->
     <option name="CARET_COLOR" value="D9B3FF" />
-    <option name="LINE_NUMBERS_COLOR" value="CCBFD9" />
-    <option name="CARET_ROW_COLOR" value="3E2C51" />
-    <option name="CONSOLE_BACKGROUND_KEY" value="30243D" />
+    <option name="SELECTION_BACKGROUND" value="8767A855" />
+    <option name="SELECTION_FOREGROUND" value="CCBFD9" />
+    <option name="CARET_ROW_COLOR" value="402D53" />
+    
+    <!-- Indent guides -->
+    <option name="INDENT_GUIDE" value="4A4056" />
+    <option name="SELECTED_INDENT_GUIDE" value="6B4E7A" />
+    <option name="WHITESPACES" value="FFFFFF21" />
+    
+    <!-- Console -->
+    <option name="CONSOLE_BACKGROUND_KEY" value="291D35" />
+    <option name="CONSOLE_FOREGROUND_KEY" value="CCBFD9" />
+    
+    <!-- Activity bar and sidebar -->
+    <option name="SIDEBAR_BACKGROUND" value="2B2136" />
+    <option name="SIDEBAR_FOREGROUND" value="B3A5C0" />
+    
+    <!-- Status bar -->
+    <option name="STATUS_BAR_BACKGROUND" value="2B2136" />
+    <option name="STATUS_BAR_FOREGROUND" value="996BC7" />
+    <option name="STATUS_BAR_BORDER" value="1C1226" />
+    
+    <!-- Tab colors -->
+    <option name="TAB_SELECTED" value="30243D" />
+    <option name="TAB_SELECTED_INACTIVE" value="3D2E4D" />
+    <option name="TAB_UNSELECTED" value="3D2E4D" />
+    <option name="TAB_UNDERLINE" value="BF8EF1" />
+    <option name="TAB_UNDERLINE_INACTIVE" value="B3A5C0" />
+    
+    <!-- Error and warning colors -->
+    <option name="ERROR_HINT" value="E3541C" />
+    <option name="WARNING_HINT" value="E69533" />
+    <option name="INFO_HINT" value="BF8EF1" />
+    
+    <!-- Search result -->
+    <option name="SEARCH_RESULT_BACKGROUND" value="6A448D22" />
+    <option name="SEARCH_MATCH_BACKGROUND" value="8767A855" />
+    
+    <!-- Merge conflict colors -->
+    <option name="MERGE_CURRENT_BACKGROUND" value="996BC722" />
+    <option name="MERGE_INCOMING_BACKGROUND" value="BF8EF122" />
+    <option name="MERGE_COMMON_BACKGROUND" value="D9B3FF22" />
+    
+    <!-- Diff colors -->
+    <option name="ADDED_LINES_COLOR" value="49E9A6" />
+    <option name="DELETED_LINES_COLOR" value="E3541C" />
+    <option name="MODIFIED_LINES_COLOR" value="E4B781" />
+    
+    <!-- VCS colors -->
+    <option name="VCS_ANNOTATIONS_COLOR_1" value="996BC7" />
+    <option name="VCS_ANNOTATIONS_COLOR_2" value="BF8EF1" />
+    <option name="VCS_ANNOTATIONS_COLOR_3" value="E4B781" />
+    <option name="VCS_ANNOTATIONS_COLOR_4" value="DF769B" />
+    <option name="VCS_ANNOTATIONS_COLOR_5" value="49ACE9" />
+    
+    <!-- Additional UI colors -->
+    <option name="NOTIFICATION_BACKGROUND" value="3D2E4D" />
+    <option name="SEPARATOR_COLOR" value="1C1226" />
+    <option name="BORDER_COLOR" value="1C1226" />
+    <option name="BUTTON_COLOR" value="8767A8" />
+    <option name="BUTTON_FOREGROUND" value="EDEBFF" />
   </colors>
   <attributes>
     <option name="BAD_CHARACTER">

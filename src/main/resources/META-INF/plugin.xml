@@ -8,14 +8,20 @@
     <description><![CDATA[
     Noctis theme collection for IntelliJ IDEA, ported from the popular VS Code theme by Liviu Schera.
     
-    This plugin provides the beautiful Noctis Viola dark theme with carefully crafted syntax highlighting
+    This plugin provides multiple beautiful Noctis dark themes with carefully crafted syntax highlighting
     and UI colors optimized for long coding sessions.
     
+    Available themes:
+    - Noctis: The original teal/cyan theme with balanced contrast
+    - Noctis Viola: Elegant violet/purple theme for a warmer coding experience
+    - Noctis Uva: Rich purple theme with sophisticated color palette
+    
     Features:
-    - Dark theme with violet/purple accent colors
+    - Multiple dark theme variants
     - Syntax highlighting optimized for multiple programming languages
     - Consistent color scheme across the entire IDE
     - Reduced eye strain with carefully selected colors
+    - VSCode-inspired design for familiar experience
     ]]></description>
 
     <!-- IntelliJ Platform Compatibility -->
@@ -24,6 +30,8 @@
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="noctis-theme" path="/noctis.theme.json"/>
         <themeProvider id="noctis-viola-theme" path="/noctis-viola.theme.json"/>
+        <themeProvider id="noctis-uva-theme" path="/noctis-uva.theme.json"/>
     </extensions>
 </idea-plugin>
